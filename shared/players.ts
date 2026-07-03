@@ -1,0 +1,173 @@
+export interface Player {
+  id: string;
+  name: string;
+  number: string;
+  position: string;
+  team: string;
+  photoUrl: string;
+}
+
+const imgBase = "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image";
+
+export const players: Player[] = [
+  {
+    id: "1",
+    name: "李明轩",
+    number: "1",
+    position: "PG",
+    team: "猛虎队",
+    photoUrl: `${imgBase}?prompt=${encodeURIComponent("basketball point guard player portrait, dynamic action pose, wearing orange jersey number 1, professional sports photography, dark background with spotlight, dramatic lighting")}&image_size=square_hd`,
+  },
+  {
+    id: "2",
+    name: "张浩然",
+    number: "2",
+    position: "SG",
+    team: "猛虎队",
+    photoUrl: `${imgBase}?prompt=${encodeURIComponent("basketball shooting guard player portrait, dynamic action pose, wearing orange jersey number 2, professional sports photography, dark background with spotlight, dramatic lighting")}&image_size=square_hd`,
+  },
+  {
+    id: "3",
+    name: "王子豪",
+    number: "3",
+    position: "SF",
+    team: "猛虎队",
+    photoUrl: `${imgBase}?prompt=${encodeURIComponent("basketball small forward player portrait, dynamic action pose, wearing orange jersey number 3, professional sports photography, dark background with spotlight, dramatic lighting")}&image_size=square_hd`,
+  },
+  {
+    id: "4",
+    name: "刘天宇",
+    number: "4",
+    position: "PF",
+    team: "猛虎队",
+    photoUrl: `${imgBase}?prompt=${encodeURIComponent("basketball power forward player portrait, dynamic action pose, wearing orange jersey number 4, professional sports photography, dark background with spotlight, dramatic lighting")}&image_size=square_hd`,
+  },
+  {
+    id: "5",
+    name: "陈志远",
+    number: "5",
+    position: "C",
+    team: "猛虎队",
+    photoUrl: `${imgBase}?prompt=${encodeURIComponent("basketball center player portrait, dynamic action pose, wearing orange jersey number 5, professional sports photography, dark background with spotlight, dramatic lighting")}&image_size=square_hd`,
+  },
+  {
+    id: "6",
+    name: "赵鹏飞",
+    number: "6",
+    position: "PG",
+    team: "飞龙队",
+    photoUrl: `${imgBase}?prompt=${encodeURIComponent("basketball point guard player portrait, dynamic action pose, wearing blue jersey number 6, professional sports photography, dark background with spotlight, dramatic lighting")}&image_size=square_hd`,
+  },
+  {
+    id: "7",
+    name: "杨星辰",
+    number: "7",
+    position: "SG",
+    team: "飞龙队",
+    photoUrl: `${imgBase}?prompt=${encodeURIComponent("basketball shooting guard player portrait, dynamic action pose, wearing blue jersey number 7, professional sports photography, dark background with spotlight, dramatic lighting")}&image_size=square_hd`,
+  },
+  {
+    id: "8",
+    name: "黄俊杰",
+    number: "8",
+    position: "SF",
+    team: "飞龙队",
+    photoUrl: `${imgBase}?prompt=${encodeURIComponent("basketball small forward player portrait, dynamic action pose, wearing blue jersey number 8, professional sports photography, dark background with spotlight, dramatic lighting")}&image_size=square_hd`,
+  },
+  {
+    id: "9",
+    name: "周文博",
+    number: "9",
+    position: "PF",
+    team: "飞龙队",
+    photoUrl: `${imgBase}?prompt=${encodeURIComponent("basketball power forward player portrait, dynamic action pose, wearing blue jersey number 9, professional sports photography, dark background with spotlight, dramatic lighting")}&image_size=square_hd`,
+  },
+  {
+    id: "10",
+    name: "吴凯旋",
+    number: "10",
+    position: "C",
+    team: "飞龙队",
+    photoUrl: `${imgBase}?prompt=${encodeURIComponent("basketball center player portrait, dynamic action pose, wearing blue jersey number 10, professional sports photography, dark background with spotlight, dramatic lighting")}&image_size=square_hd`,
+  },
+  {
+    id: "11",
+    name: "徐浩宇",
+    number: "11",
+    position: "PG",
+    team: "雷霆队",
+    photoUrl: `${imgBase}?prompt=${encodeURIComponent("basketball point guard player portrait, dynamic action pose, wearing red jersey number 11, professional sports photography, dark background with spotlight, dramatic lighting")}&image_size=square_hd`,
+  },
+  {
+    id: "12",
+    name: "孙铭泽",
+    number: "12",
+    position: "SG",
+    team: "雷霆队",
+    photoUrl: `${imgBase}?prompt=${encodeURIComponent("basketball shooting guard player portrait, dynamic action pose, wearing red jersey number 12, professional sports photography, dark background with spotlight, dramatic lighting")}&image_size=square_hd`,
+  },
+  {
+    id: "13",
+    name: "马天翔",
+    number: "13",
+    position: "SF",
+    team: "雷霆队",
+    photoUrl: `${imgBase}?prompt=${encodeURIComponent("basketball small forward player portrait, dynamic action pose, wearing red jersey number 13, professional sports photography, dark background with spotlight, dramatic lighting")}&image_size=square_hd`,
+  },
+  {
+    id: "14",
+    name: "朱宏达",
+    number: "14",
+    position: "PF",
+    team: "雷霆队",
+    photoUrl: `${imgBase}?prompt=${encodeURIComponent("basketball power forward player portrait, dynamic action pose, wearing red jersey number 14, professional sports photography, dark background with spotlight, dramatic lighting")}&image_size=square_hd`,
+  },
+  {
+    id: "15",
+    name: "胡子轩",
+    number: "15",
+    position: "C",
+    team: "雷霆队",
+    photoUrl: `${imgBase}?prompt=${encodeURIComponent("basketball center player portrait, dynamic action pose, wearing red jersey number 15, professional sports photography, dark background with spotlight, dramatic lighting")}&image_size=square_hd`,
+  },
+  {
+    id: "16",
+    name: "林宇航",
+    number: "16",
+    position: "PG",
+    team: "烈焰队",
+    photoUrl: `${imgBase}?prompt=${encodeURIComponent("basketball point guard player portrait, dynamic action pose, wearing green jersey number 16, professional sports photography, dark background with spotlight, dramatic lighting")}&image_size=square_hd`,
+  },
+  {
+    id: "17",
+    name: "郭嘉文",
+    number: "17",
+    position: "SG",
+    team: "烈焰队",
+    photoUrl: `${imgBase}?prompt=${encodeURIComponent("basketball shooting guard player portrait, dynamic action pose, wearing green jersey number 17, professional sports photography, dark background with spotlight, dramatic lighting")}&image_size=square_hd`,
+  },
+  {
+    id: "18",
+    name: "何启明",
+    number: "18",
+    position: "SF",
+    team: "烈焰队",
+    photoUrl: `${imgBase}?prompt=${encodeURIComponent("basketball small forward player portrait, dynamic action pose, wearing green jersey number 18, professional sports photography, dark background with spotlight, dramatic lighting")}&image_size=square_hd`,
+  },
+  {
+    id: "19",
+    name: "罗伟杰",
+    number: "19",
+    position: "PF",
+    team: "烈焰队",
+    photoUrl: `${imgBase}?prompt=${encodeURIComponent("basketball power forward player portrait, dynamic action pose, wearing green jersey number 19, professional sports photography, dark background with spotlight, dramatic lighting")}&image_size=square_hd`,
+  },
+  {
+    id: "20",
+    name: "谢宇飞",
+    number: "20",
+    position: "C",
+    team: "烈焰队",
+    photoUrl: `${imgBase}?prompt=${encodeURIComponent("basketball center player portrait, dynamic action pose, wearing green jersey number 20, professional sports photography, dark background with spotlight, dramatic lighting")}&image_size=square_hd`,
+  },
+];
